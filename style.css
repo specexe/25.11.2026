@@ -16,7 +16,7 @@ body {
     min-height: 100vh;
 }
 
-/* Верхний блок (красные линии) */
+
 .top-section {
     display: flex;
     border-bottom: 2px solid #cbd5e1;
@@ -72,13 +72,13 @@ body {
     color: #475569;
 }
 
-/* Нижний блок */
+
 .bottom-section {
     display: flex;
     flex: 1;
 }
 
-/* Левая колонка (синие линии) */
+
 .contacts-zone {
     width: 280px;
     border-right: 2px solid #cbd5e1;
@@ -104,13 +104,12 @@ body {
     font-size: 15px;
     word-break: break-all;
 }
-
 .contacts-zone a:hover {
     text-decoration: underline;
     color: #2563eb;
 }
 
-/* Правая основная зона */
+
 .content-zone {
     flex: 1;
     padding: 40px 50px;
