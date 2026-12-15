@@ -1,0 +1,133 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #ffffff;
+    color: #1e293b;
+}
+
+.page {
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+}
+
+/* Верхний блок (красные линии) */
+.top-section {
+    display: flex;
+    border-bottom: 2px solid #cbd5e1;
+    min-height: 240px;
+}
+
+.avatar-zone {
+    width: 280px;
+    border-right: 2px solid #cbd5e1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 25px;
+    flex-shrink: 0;
+}
+
+.avatar-img {
+    width: 170px;
+    height: 170px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 2px dashed #64748b;
+    background-color: #f1f5f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: #64748b;
+    font-size: 14px;
+}
+
+.about-zone {
+    flex: 1;
+    padding: 40px 50px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    gap: 10px;
+}
+
+.about-zone h1 {
+    font-size: 32px;
+    color: #0f172a;
+}
+
+.group {
+    font-size: 18px;
+    font-weight: 600;
+    color: #334155;
+}
+
+.description {
+    font-size: 18px;
+    color: #475569;
+}
+
+/* Нижний блок */
+.bottom-section {
+    display: flex;
+    flex: 1;
+}
+
+/* Левая колонка (синие линии) */
+.contacts-zone {
+    width: 280px;
+    border-right: 2px solid #cbd5e1;
+    background-color: #f8fafc;
+    padding: 35px 25px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    flex-shrink: 0;
+}
+
+.contacts-zone h3 {
+    font-size: 15px;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    color: #64748b;
+    margin-bottom: 4px;
+}
+
+.contacts-zone a {
+    color: #0f172a;
+    text-decoration: none;
+    font-size: 15px;
+    word-break: break-all;
+}
+
+.contacts-zone a:hover {
+    text-decoration: underline;
+    color: #2563eb;
+}
+
+/* Правая основная зона */
+.content-zone {
+    flex: 1;
+    padding: 40px 50px;
+}
+
+.btn-config {
+    display: inline-block;
+    padding: 10px 24px;
+    border: 2px solid #000000;
+    color: #000000;
+    background-color: #ffffff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.btn-config:hover {
+    background-color: #000000;
+    color: #ffffff;
+}
